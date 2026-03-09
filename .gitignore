@@ -1,5 +1,20 @@
 # Folders
 .venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
 
 # Files
 .env
+.env.local
+*.py[cod]
+*$py.class
+*.pyo
+.Python
+*.egg
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+.DS_Store
